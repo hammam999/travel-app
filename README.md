@@ -1,16 +1,154 @@
-# travel_app
+# تطبيق تأشيرات العمرة والزيارات السياحية
 
-A new Flutter project.
+تطبيق Flutter لبيع تأشيرات العمرة والزيارات السياحية لدول الخليج، مع لوحة تحكم متكاملة لإدارة المنتجات والطلبات.
 
-## Getting Started
+## 📱 الميزات الرئيسية
 
-This project is a starting point for a Flutter application.
+### للمستخدمين:
+- ✅ تسجيل الدخول والتسجيل
+- ✅ تصفح الخدمات والعروض
+- ✅ نظام سلة التسوق
+- ✅ طلب عدة خدمات في طلب واحد
+- ✅ رفع إثبات التحويل البنكي (صورة/PDF)
+- ✅ تتبع حالة الطلبات (قيد المراجعة، مقبول، مرفوض، مكتمل)
+- ✅ إشعارات فورية عند تحديث الطلبات
+- ✅ عرض بانرات العروض الجديدة (Carousel Slider)
 
-A few resources to get you started if this is your first Flutter project:
+### للمدراء (Admin):
+- ✅ لوحة تحكم متكاملة
+- ✅ إدارة المنتجات (إضافة، تعديل، حذف)
+- ✅ إدارة التصنيفات
+- ✅ إدارة البانرات الإعلانية
+- ✅ إدارة الطلبات (قبول، رفض، إكمال)
+- ✅ عرض إثبات التحويل البنكي للطلبات
+- ✅ إرسال إشعارات للمستخدمين
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ التقنيات المستخدمة
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Flutter** - تطوير التطبيق
+- **Firebase Authentication** - نظام المصادقة
+- **Cloud Firestore** - قاعدة البيانات
+- **Firebase Storage** - تخزين الصور
+- **Firebase Cloud Messaging** - الإشعارات الفورية
+- **Provider** - إدارة الحالة
+- **Cached Network Image** - عرض الصور بكفاءة
+- **Carousel Slider** - عرض البانرات
+
+## 📦 البنية الأساسية للمشروع
+
+```
+lib/
+├── core/
+│   ├── constants/      # الثوابت
+│   ├── theme/          # تصميم التطبيق
+│   ├── utils/          # أدوات مساعدة
+│   └── routes/         # التنقل بين الشاشات
+├── models/             # نماذج البيانات
+├── services/           # خدمات Firebase
+├── providers/          # إدارة الحالة
+├── screens/            # شاشات التطبيق
+│   ├── auth/          # شاشات المصادقة
+│   ├── home/          # الشاشة الرئيسية
+│   ├── product/       # تفاصيل المنتج
+│   ├── cart/          # السلة
+│   ├── orders/        # الطلبات
+│   └── admin/         # لوحة التحكم
+└── widgets/            # واجهات قابلة لإعادة الاستخدام
+```
+
+## 🚀 البدء
+
+### المتطلبات:
+- Flutter SDK (3.35.2 أو أحدث)
+- حساب Firebase
+- محرر أكواد (VS Code, Android Studio)
+
+### 1. تثبيت المشروع:
+
+```bash
+flutter pub get
+```
+
+### 2. إعداد Firebase:
+
+راجع ملف [FIREBASE_SETUP.md](FIREBASE_SETUP.md) للحصول على إرشادات مفصلة.
+
+### 3. تشغيل التطبيق:
+
+```bash
+flutter run
+```
+
+## 📋 المهام المتبقية
+
+### ضروري لإكمال التطبيق:
+
+1. **إعداد Firebase:**
+   - إنشاء مشروع Firebase
+   - إضافة ملفات التكوين (google-services.json و GoogleService-Info.plist)
+   - تفعيل Authentication, Firestore, Storage, Cloud Messaging
+
+2. **شاشات السلة والطلبات:**
+   - شاشة السلة (Cart Screen)
+   - شاشة الدفع (Checkout Screen)
+   - شاشة الطلبات (Orders Screen)
+   - شاشة تفاصيل الطلب (Order Details)
+
+3. **لوحة التحكم (Admin):**
+   - شاشة إدارة المنتجات
+   - شاشة إدارة التصنيفات
+   - شاشة إدارة البانرات
+   - شاشة إدارة الطلبات
+   - شاشة المستخدمين
+
+4. **تحسينات:**
+   - إضافة شاشة تفاصيل المنتج
+   - تحسين واجهة المستخدم
+   - إضافة رسوم متحركة
+   - معالجة الأخطاء بشكل أفضل
+
+## 💳 نظام الدفع
+
+حالياً يدعم التطبيق:
+- **التحويل البنكي فقط**
+- رفع إثبات التحويل (صورة/PDF)
+- مراجعة يدوية من الإدارة
+
+## 🌍 العملة
+
+العملة المستخدمة: **الجنيه السوداني (SDG)**
+
+## 📱 متطلبات النظام
+
+- Android: API 21+ (Android 5.0)
+- iOS: iOS 12.0+
+- Web: متصفحات حديثة
+
+## 🔐 الأمان
+
+- المصادقة عبر Firebase Authentication
+- قواعد Firestore Security Rules
+- رفع الملفات آمن عبر Firebase Storage
+- التحقق من الأدوار (Admin/User)
+
+## 📄 الترخيص
+
+هذا المشروع خاص بالعميل ولا يجوز استخدامه دون إذن.
+
+## 👨‍💻 التطوير
+
+للمساهمة في التطوير:
+
+1. قم بعمل Fork للمشروع
+2. أنشئ Branch جديد (`git checkout -b feature/amazing-feature`)
+3. قم بعمل Commit للتغييرات (`git commit -m 'Add amazing feature'`)
+4. قم بعمل Push للـ Branch (`git push origin feature/amazing-feature`)
+5. افتح Pull Request
+
+## 📞 الدعم
+
+للحصول على الدعم، يرجى التواصل مع فريق التطوير.
+
+---
+
+**ملاحظة مهمة:** هذا المشروع في مرحلة التطوير الأولية. يحتاج إلى إكمال الشاشات والميزات المذكورة أعلاه قبل الإطلاق.
